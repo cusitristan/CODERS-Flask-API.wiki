@@ -17,7 +17,7 @@ For the purposes of this milestone we have implemented two workflows, `on push`,
 ## On Push
 The first workflow we setup is triggered by the `push` event. Every time a change is committed to the repository, this workflow will use `action a` to starts a docker container from a docker file included in the original CODERS project. Since the project is written in python, and does not need to be built as such, this effectively serves as building the code. As upon startup the docker container begins to run the Flask app implementing the API. The runner VM provided by GitHub then calls the (dummy) test scripts. In the presence of the database this action can easily be modified to run the real test suite, and interact with the running Docker container.  
 
-**Time based:** 
+**Time based:** A second proof-of-concept workflow was added to be triggered based on a schedule. Initially this schedule was set to run once, at midnight on the 20th of each month, and then changed to run at 5:00am on the 21st. It was observed that this workflow ran at the desired time. Since this workflow only runs a simplified test suite and the project is not under active development, it was felt that in order to avoid consuming unnecessary resources the schedule should be set to run only once, rather than periodically. If and when this project is under active development again this workflow could be edited to meet the needs of the development team.
 
 **Action A:** 
 
