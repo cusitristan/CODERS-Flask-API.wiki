@@ -20,7 +20,7 @@ The first workflow we setup is triggered by the `push` event. Every time a chang
 
 ## Time Based
 
-A second proof-of-concept workflow was added to be triggered based on a schedule. Initially this schedule was set to run once, at midnight on the 20th of each month, and then changed to run at 5:00am on the 21st. It was observed that this workflow ran at the desired time. Since this workflow only runs a simplified test suite and the project is not under active development, it was felt that in order to avoid consuming unnecessary resources the schedule should be set to run only once, rather than periodically. If and when this project is under active development again this workflow could be edited to meet the needs of the development team.  
+A second proof-of-concept workflow was added to be triggered based on a schedule. Initially, this schedule was set to run once, at midnight on the 20th of each month, and then changed to run at 5:00 am on the 21st. It was observed that this workflow ran at the desired time. Since this workflow only runs a simplified test suite and the project is not under active development, it was felt that in order to avoid consuming unnecessary resources the schedule should be set to run only once, rather than periodically. If and when this project is under active development again this workflow could be edited to meet the needs of the development team.  
 
 ## Action A
 
@@ -53,9 +53,7 @@ What we see is the action:
 
 
 # Team Work Log
-
-Introduction (describe the chosen project, what does the system do, where did you find it, why did you select it)
-Migration to CI (describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)
-Explain the CI workflows you have set up.
-CI Change Scenario (describe a sample scenario with screen shots that shows the CI workflows at work)
-Team work log (describe a log book of all work that team members performed on this project, including times and tasks performed.)
+- Report Section: Introduction
+- Report Section: Migration to CI
+- Report Section: CI Workflows
+- Report Section: CI Change Scenario @Tristan
