@@ -4,11 +4,11 @@ The project chosen for Continuous Integration (CI) implementation is the Canadia
 
 # Migration to CI  
 
-The structure of the CODERS project uses docker to run a flask web server which implements an API. The API accessible locally and via the network. This API provides a simple web interface for sending queries to the CODERS database. However, neither the database framework nor the data, is included in this project.   
+The structure of the CODERS project uses docker to run a Flask web server which implements an API. The API accessible locally and via the network. This API provides a simple web interface for sending queries to the CODERS database. However, neither the database framework nor the data, is included in this project.   
 
-As this project was designed for use the SESIT group, the Flask app includes a test suite which validates the ability of the API to query the database. However, the existing test suite cannot be run without the database present.   
+As this project was designed for the SESIT group, the Flask app includes a test suite which validates the ability of the API to query the database. However, the existing test suite cannot be run without the database present.   
 
-Workflows where setup which build the project and run the test suite. For the purposes of this CI demonstration, a suite of dummy-tests have been added in order to show the ability of the newly added actions to run the test suite. An action which would run the real test suite has been added but commented out (as it would fail without the database).
+Workflows were set up which build the project and run the test suite. For the purposes of this CI demonstration, a suite of dummy-tests have been added in order to show the ability of the newly added actions to run the test suite. An action which would run the real test suite has been added but commented out (as it would fail without the database).
 
 # CI Workflows  
 
@@ -16,7 +16,7 @@ For the purposes of this milestone we have implemented two workflows, `on push`,
 
 ## On Push
 
-The first workflow we setup is triggered by the `push` event. Every time a change is committed to the repository, this workflow will use `action a` to starts a docker container from a docker file included in the original CODERS project. Since the project is written in python, and does not need to be built as such, this effectively serves as building the code. As upon startup the docker container begins to run the Flask app implementing the API. The runner VM provided by GitHub then calls the (dummy) test scripts. In the presence of the database this action can easily be modified to run the real test suite, and interact with the running Docker container.  
+The first workflow we setup is triggered by the `push` event. Every time a change is committed to the repository, this workflow will use `action a` to start a docker container from a Dockerfile included in the original CODERS project. Since the project is written in python, and does not need to be built, this effectively serves as building the code. Upon startup, the docker container begins to run the Flask app implementing the API. The runner VM provided by GitHub then calls the (dummy) test scripts. In the presence of the database this action can easily be modified to run the real test suite, and interact with the running Docker container.  
 
 ## Time Based
 
@@ -34,7 +34,7 @@ Next, the developer makes the changes they want on that branch and then they cre
 
 ![alt text](https://github.com/cusitristan/personal/blob/main/images/CODERS_docs/example_pr_result.png "example pr result")
 
-As we can see, the PR merge is blocked because it has not yet been approved/reviewed. However, some automatic checks have been run in the meantime. There are two checks that happen automatically, each for different versions of Ubuntu the Linux OS that the code needs to run on.
+As we can see, the PR merge is blocked because it has not yet been approved/reviewed. However, some automatic checks have been run in the meantime. There are two checks that happen automatically, each for different versions of Ubuntu, the Linux OS that the code needs to run on.
 The checks are a result of GitHub Actions and to see more details on this we navigate to the Actions tab:
 
 ![alt text](https://github.com/cusitristan/personal/blob/main/images/CODERS_docs/example_actions_result.png "example actions")
@@ -53,9 +53,9 @@ What we see is the action:
 
 
 # Team Work Log
-- Create `on_push` workflow @all
-- Create `time_based` workflow @all
-- Create build action `start_docker` @all
+- Create `on push` workflow @all
+- Create `time based` workflow @all
+- Create build action `start docker` @all
 - Parameterizing workflows @Sean
 - Create dummy test script @Tristan
 - Set up branch protections @Tristan
