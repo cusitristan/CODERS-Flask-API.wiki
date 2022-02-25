@@ -28,32 +28,31 @@ This very simple default action simply spools up the docker container included i
 
 # CI Change Scenario  
 
-Say a developer for CODERS wants to make a change to the codebase. As per convention, they create a new branch, let's call it "example_pr".
+Say a developer wants to make a change to the codebase. As per convention, they create a new branch, let's call it "example_pr".
+
 Next, the developer makes the changes they want on that branch and then they create a pull request (PR). The PR requires approval from another developer so one is added as a "reviewer". Once labels and other PR details are filled in the PR is created:
 
 ![alt text](https://github.com/cusitristan/personal/blob/main/images/CODERS_docs/example_pr_result.png "example pr result")
 
-As we can see, the PR merge is blocked because it has not yet been approved/reviewed. However, some automatic checks have been run in the meantime. There are two checks that happen automatically, each for different versions of ubuntu the Linux OS that the code needs to run on.
-The checks are a result of GitHub Actions and to see more details on this we can navigate to the Actions tab:
+As we can see, the PR merge is blocked because it has not yet been approved/reviewed. However, some automatic checks have been run in the meantime. There are two checks that happen automatically, each for different versions of Ubuntu the Linux OS that the code needs to run on.
+The checks are a result of GitHub Actions and to see more details on this we navigate to the Actions tab:
 
 ![alt text](https://github.com/cusitristan/personal/blob/main/images/CODERS_docs/example_actions_result.png "example actions")
 
-Above we see that two actions were triggered from a push one for each version of ubuntu that needed to be checked. The green arrows show the actions succeeded! To look further into what these actions are checking we can expand on one of them:
+Above we see that two actions were triggered from a push one for each version of Ubuntu that needed to be checked. The green arrows show the actions succeeded! To look further into what these actions are checking we can expand on one of them:
 
 ![alt text](https://github.com/cusitristan/personal/blob/main/images/CODERS_docs/example_unit_tests_running.png "example action")
 
 What we see is the action:
-- first setting up the virtual machine that runs the build (set up job)
-- then it clones the codebase onto it (Run actions/checkout@v1)
-- then it builds and runs the CODERS app (Run ./action-a)
-- then it installs dependencies for the unit tests (Install dependencies)
-- then it runs the test suit for CODERS (Run Unit Tests) 
-- finally, it wraps everything up and finishes (Complete Job)
-
+- first setting up the virtual machine that runs the build *(set up job)*
+- then it clones the codebase onto it *(Run actions/checkout@v1)*
+- then it builds and runs the CODERS app *(Run ./action-a)*
+- then it installs dependencies for the unit tests *(Install dependencies)*
+- then it runs the test suit for CODERS *(Run Unit Tests)* 
+- finally, it wraps everything up and finishes *(Complete Job)*
 
 
 # Team Work Log
-
 
 Introduction (describe the chosen project, what does the system do, where did you find it, why did you select it)
 Migration to CI (describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)
