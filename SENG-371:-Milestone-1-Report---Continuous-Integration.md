@@ -56,13 +56,13 @@ What we see is the action:
 - Create `on_push` workflow
 - Create `time_based` workflow
 - Create build action `start_docker`
-- Parameterizing workflows
+- Parameterizing workflows @Sean
 - Create dummy test script @Tristan
 - Set up branch protections @Tristan
 - Create and use Kanban board @Tristan @Dustin @Sean
 - Making and reviewing PRs @Tristan @Dustin @Sean
 - Creating Issues @Dustin @Sean
 - Report Section: Introduction
-- Report Section: Migration to CI
-- Report Section: CI Workflows
+- Report Section: Migration to CI @Sean
+- Report Section: CI Workflows @Sean
 - Report Section: CI Change Scenario @Tristan
