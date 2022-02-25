@@ -53,16 +53,16 @@ What we see is the action:
 
 
 # Team Work Log
-- Create `on_push` workflow
-- Create `time_based` workflow
-- Create build action `start_docker`
+- Create `on_push` workflow @all
+- Create `time_based` workflow @all
+- Create build action `start_docker` @all
 - Parameterizing workflows @Sean
 - Create dummy test script @Tristan
 - Set up branch protections @Tristan
-- Create and use Kanban board @Tristan @Dustin @Sean
-- Making and reviewing PRs @Tristan @Dustin @Sean
+- Create and use Kanban board @all
+- Making and reviewing PRs @all
 - Creating Issues @Dustin @Sean
-- Report Section: Introduction
+- Report Section: Introduction @Dustin
 - Report Section: Migration to CI @Sean
 - Report Section: CI Workflows @Sean
 - Report Section: CI Change Scenario @Tristan
