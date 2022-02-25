@@ -44,12 +44,12 @@ Above we see that two actions were triggered from a push one for each version of
 ![alt text](https://github.com/cusitristan/personal/blob/main/images/CODERS_docs/example_unit_tests_running.png "example action")
 
 What we see is the action:
-- first setting up the virtual machine that runs the build *(set up job)*
-- then it clones the codebase onto it *(Run actions/checkout@v1)*
-- then it builds and runs the CODERS app *(Run ./action-a)*
-- then it installs dependencies for the unit tests *(Install dependencies)*
-- then it runs the test suit for CODERS *(Run Unit Tests)* 
-- finally, it wraps everything up and finishes *(Complete Job)*
+- first setting up the virtual machine that runs the build **(set up job)**
+- then it clones the codebase onto it **(Run actions/checkout@v1)**
+- then it builds and runs the CODERS app **(Run ./action-a)**
+- then it installs dependencies for the unit tests **(Install dependencies)**
+- then it runs the test suit for CODERS **(Run Unit Tests)** 
+- finally, it wraps everything up and finishes **(Complete Job)**
 
 
 # Team Work Log
