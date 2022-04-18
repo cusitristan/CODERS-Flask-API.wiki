@@ -1,13 +1,26 @@
 # Introduction  
 
-The project chosen for Feature Implementation or Bug Fix is the Canadian Open-source Database for Electricity Research and Systems-Modelling (CODERS). CODERS is an open-source database developed by Dustin Aldana and Tristan Cusi for the SESIT group at the University of Victoria. The project aims to provide a central hub for Canadian energy system data that is easily accessible to energy researchers. The current system is a REST API that processes HTTP requests and returns data in JSON format. The API was built using Python’s Flask library and deployed in a Docker container. As the previous developers of this system, the group decided to move forward with this system because of the familiarity with the code. It is also a system that could greatly benefit from the features chosen.
+The project chosen for Feature Implementation or Bug Fix is the Canadian Open-source Database for Electricity Research and Systems-Modelling (CODERS). CODERS is an open-source database originally developed by Dustin Aldana and Tristan Cusi for the SESIT group at the University of Victoria. The project aims to provide a central hub for Canadian energy system data that is easily accessible to energy researchers. The current system is a REST API that processes HTTP requests and returns data in JSON format. The API was built using Python’s Flask library and deployed in a Docker container. As the previous developers of this system, the group decided to move forward with this system because of the familiarity with the code. It is also a system that could greatly benefit from the features chosen.
 
 # Feature Implementations
-Since this project has had little development since our team members last worked on it there were no open issues to work on. However, with the team's familiarity, we were able to think of some ideas for features that would be helpful. The first is an upgrade to the landing page of the API. Most endpoints return a JSON file of data but the main home page returns a simple HTML page with a link to the documentation. We decided to upgrade this to a new HTML page with CSS styling and links to more resources. The second feature implementation is a new parameter for the API that allows users to request the number of rows returned in the query. Previously each query returned all rows in the database but with this new feature, users can specify how many many.
+Since this project has had little development since our team members last worked on it there were no open issues to work on. However, with the team's familiarity, we were able to think of some ideas for features that would be helpful.  
 
-## Feature 1: Upgraded Landing Page
+### Feature 1: New API Documentation Landing Page
+#### Team Member(s): Sean McAuliffe
+The first chosen feature is an upgrade to the landing page of the API. Most endpoints return a JSON file of data but the main home page returns a simple HTML page with a link to the documentation. We decided to upgrade this to a new HTML page with CSS styling and links to more resources.
 
-## Feature 2: Row Limit Parameter  
+### Feature 2: Query Row Limit
+#### Team Member(s): Dustin Aldana, Tristan Cusi
+The second chosen feature is a new parameter for the API that allows users to request the number of rows returned in the query. Previously each query returned all rows in the database but with this new feature, users can specify how many many.
+
+### Feature 1 Implementation: Upgraded Landing Page
+
+**Before:**
+
+
+**After:**
+
+### Feature 2 Implementation: Row Limit Parameter  
 This feature implementation is one that gives users the ability to specify how many rows of data are returned from an API query. Previously when users made a request to the API the users would receive a resulting JSON with all the rows in the database for that query. Now users are able to choose the number of rows returned in order to lower bandwidth and speed.
 
 The feature was implemented using HTTP request parameters. Parameters have already been implemented with the API to give the user the ability to filter requests. For example, a user could specify what province the data should represent with a request like `www.domain_name/substations?province=NB`. In order to implement, the API must know to look for a certain parameter in the HTTP request and then adjust the response based on that. 
