@@ -133,5 +133,6 @@ After implementing the above for every table, we updated documentation and added
 Tests did pass, so we merged the PR.
 
 # Contributions
-Dustin Aldana - Added row limiting feature
-Sean McAuliffe - Created new API documentation landing page, wrote Feature 1 wiki entry
+* Dustin Aldana - Added row limiting feature 
+* Sean McAuliffe - Created new API documentation landing page, wrote Feature 1 wiki entry 
+* Tristan Cusi - Created tests for API feature, edited documentation, wrote feature 2 wiki entry
