@@ -51,7 +51,11 @@ We verified that the webpage is rendered correctly by the docker-flask app by sp
 
 **Before:**
 
+![](https://github.com/cusitristan/CODERS-Flask-API/blob/main/docker_flask/app/app/images/old_page.png)
+
 **After:**
+
+![](https://github.com/cusitristan/CODERS-Flask-API/blob/main/docker_flask/app/app/images/new_page.png?raw=true)
 
 ### Feature 2 Implementation: Row Limit Parameter  
 This feature implementation is one that gives users the ability to specify how many rows of data are returned from an API query. Previously when users made a request to the API the users would receive a resulting JSON with all the rows in the database for that query. Now users are able to choose the number of rows returned in order to lower bandwidth and speed.
