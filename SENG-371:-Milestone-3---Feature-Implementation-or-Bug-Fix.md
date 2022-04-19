@@ -107,17 +107,28 @@ Assuming the parameter is valid.
 
 After implementing the above for every table, we updated documentation and added the following tests.
 ```
-def test_return_based_on_limit(self):
+	def test_return_based_on_limit(self):
 		response = requests.get(BASE +"/substations?limit=100")
 		response_code = response.status_code
 		response_dict = response.json()
 		self.assertEqual(response_code, 200)
 		self.assertEqual(len(response_dict), 100)
 
-def test_return_based_on_non_int_limit(self):
+	def test_return_based_on_non_int_limit(self):
 		response = requests.get(BASE +"/substations?limit=blah")
 		response_code = response.status_code
 		self.assertEqual(response_code, 404)
+
+	def test_return_based_on_neg_int_limit(self):
+		response = requests.get(BASE +"/substations?limit=-1")
+		response_code = response.status_code
+		self.assertEqual(response_code, 404)
+
+	def test_return_based_on_0_limit(self):
+		response = requests.get(BASE +"/substations?limit=0")
+		response_code = response.status_code
+		self.assertEqual(response_code, 200)
+		self.assertEqual(len(response_dict), 0)
 ```
 Tests did pass, so we merged the PR.
 
