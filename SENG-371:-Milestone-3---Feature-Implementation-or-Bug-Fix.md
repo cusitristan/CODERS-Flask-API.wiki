@@ -15,8 +15,41 @@ The second chosen feature is a new parameter for the API that allows users to re
 
 ### Feature 1 Implementation: Upgraded Landing Page
 
-**Before:**
+It was decided that the new landing page should be upgraded to include more relevant information for CODERS users. The new page should include all information contained on the old page. It should additionally contain: a support email, a link to the developers / maintainers profiles, and a link to the parent organizations website. The main difference is that the new landing page should be upgraded to use modern HTML / CSS to provide a more familiar experience to users.
 
+The original landing page contained only a link to the API documentation embedded in a basic HTML template.
+
+```html
+<!DOCTYPE html>
+ <html>
+     <head>
+         <meta charset="UTF-8">
+         <title>CODERS Database</title>
+         <!-- <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/home_page.css') }}"> -->
+         <link rel="stylesheet" type="text/css" href="home.css">
+     </head>
+
+     <body style="text-align: center;">
+         <h1>Welcome to the CODERS Database</h1>
+         <p>We recommend that you visit our documentation page<br/>
+             along with the provided CODERS User Guide to learn<br/>
+             about the functions of CODERS.</p>
+         <functions>
+             <h4>You can find an interactive version of the API documentation</h4>
+             <a href="http://206.12.95.90/api/docs"><p>Here</p></a>
+
+         </functions>
+     </body>
+ </html> 
+```
+
+In order to quickly achieve a modern HTML / CSS environment to embed the new information into, a [W3 Template](https://www.w3schools.com/w3css/tryw3css_templates_start_page.htm) was used. This template was customized to thematically match the SESIT website. Additional customization was done by importing relevant [Font-Awesome](https://fontawesome.com/icons) icons.
+
+The results can be seen below. The new landing page looks modern, and is thematically consistent with the parent organizations landing page. Space for support emails, developer profiles, and a link to SESIT have been added.
+
+We verified that the webpage is rendered correctly by the docker-flask app by spooling up the docker container and viewing the landing page.
+
+**Before:**
 
 **After:**
 
@@ -90,3 +123,4 @@ Tests did pass, so we merged the PR.
 
 # Contributions
 Dustin Aldana - Added row limiting feature
+Sean McAuliffe - Created new API documentation landing page, wrote Feature 1 wiki entry
