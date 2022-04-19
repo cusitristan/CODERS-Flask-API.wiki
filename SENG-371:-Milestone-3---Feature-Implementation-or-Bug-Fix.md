@@ -62,7 +62,7 @@ To look for a parameter in an HTTP request with flask we used
 `limit = request.args.get('limit')`
 
 Then we pass the limit parameter to the large if-else block that directs the route to the method that handles a specific table in the database:
-``` 
+```python
 if table == 'generators' and gen_type:
         return return_generator_type(province, gen_type, limit)
     ## Redirect to the reference list
@@ -89,24 +89,24 @@ if table == 'generators' and gen_type:
 ```
 
 After that, we check the parameter is a valid entry and if not return a 404 error code:
-```
+```python
 f limit:
         if not limit.isdigit():
             raise InvalidUsage('Limit is not an integer',status_code=404)
 ``` 
 Then with an example query of:
 
-```
+```python
 query = f"SELECT * FROM {table};"
 ```
 We add:
-```
+```python
 query = query.replace(";", f" LIMIT {limit};")
 ```
 Assuming the parameter is valid.
 
 After implementing the above for every table, we updated documentation and added the following tests.
-```
+```python
 	def test_return_based_on_limit(self):
 		response = requests.get(BASE +"/substations?limit=100")
 		response_code = response.status_code
